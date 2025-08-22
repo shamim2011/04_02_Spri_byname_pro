@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>  
+<beans 
+    xmlns="http://www.springframework.org/schema/beans" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns:p="http://www.springframework.org/schema/p" 
+    xsi:schemaLocation="http://www.springframework.org/schema/beans  
+     http://www.springframework.org/schema/beans/spring-beans-3.0.xsd">
+    
+<bean class="Com.spring_04_Projects._02_Spri_byname_pro.Car" id="cr" autowire="byName">
+</bean>      
+    
+
+<bean class="Com.spring_04_Projects._02_Spri_byname_pro.Engine" id="eng1">
+	<property name="engNo" value="1234"/>
+	<property name="engType" value="Disel"/>
+</bean>    
+
+<bean class="Com.spring_04_Projects._02_Spri_byname_pro.Engine" id="eng">
+	<property name="engNo" value="3456"/>
+	<property name="engType" value="Petrol"/>
+</bean>      
+     
+</beans>
